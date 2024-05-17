@@ -25,7 +25,7 @@ Code-switching between intent knowledge graph and decision-making contexts
 | Does the tool have any special hardware requirements (CPU, RAM, GPU)? | TBD |
 | Which technology stack does the tool use? | Python |
 | Does the tool need a database, and which one? | TBD, probably yes for stand-alone version |
-| What other prerequisites does the tool have (k8s etc.)? | TBD |
+| What other prerequisites does the tool have (K8s etc.)? | TBD |
 
 ### Integration within INTEND
 | Question | Answer |
