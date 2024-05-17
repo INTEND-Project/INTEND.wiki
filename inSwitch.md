@@ -18,7 +18,7 @@ Code-switching between intent knowledge graph and decision-making contexts
 ### Tech stack
 | Question | Answer |
 | -------- | ------ |
-| Is the tool stand-alone, or does it consist of multiple applications and services? <br> _Describe the architecture, if applicable._ | Two versions, stand-alone and integrated with inChat |
+| Is the tool stand-alone, or does it consist of multiple applications and services? <br> _Describe the architecture, if applicable._ | Stand-alone, and integrated with inChat |
 | How is the tool invoked (CLI, GUI, Web)? | CLI / Web App |
 | If the tool is a service, is it deployed and accessible somewhere, or can we deploy it? | Both, but not yet available |
 | Which OS / distro does the tool require? | Ubuntu |
