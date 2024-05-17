@@ -25,7 +25,7 @@ Chat-based interface for continual interaction between stakeholders and continuu
 | Does the tool have any special hardware requirements (CPU, RAM, GPU)? | N/A |
 | Which technology stack does the tool use? | N/A |
 | Does the tool need a database, and which one? | GraphDB |
-| What other prerequisites does the tool have (k8s etc.)? | None |
+| What other prerequisites does the tool have (K8s etc.)? | None |
 
 ### Integration within INTEND
 | Question | Answer |
