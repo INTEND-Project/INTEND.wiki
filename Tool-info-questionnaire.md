@@ -23,7 +23,7 @@
 | Does the tool have any special hardware requirements (CPU, RAM, GPU)? | |
 | Which technology stack does the tool use? | |
 | Does the tool need a database, and which one? | |
-| What other prerequisites does the tool have? | |
+| What other prerequisites does the tool have (k8s etc.)? | |
 
 ### Integration within INTEND
 | Question | Answer |
