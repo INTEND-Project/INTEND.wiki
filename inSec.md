@@ -25,7 +25,7 @@ Assessment of end-to-end data security on multi-provider security and identity m
 | Does the tool have any special hardware requirements (CPU, RAM, GPU)? | TBD |
 | Which technology stack does the tool use? | TBD |
 | Does the tool need a database, and which one? | TBD |
-| What other prerequisites does the tool have (k8s etc.)? | TBD |
+| What other prerequisites does the tool have (K8s etc.)? | TBD |
 
 ### Integration within INTEND
 | Question | Answer |
