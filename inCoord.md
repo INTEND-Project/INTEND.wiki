@@ -1,0 +1,1 @@
+Decentralized and federated decision coordinator for global adaptation
