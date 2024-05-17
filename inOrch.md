@@ -23,7 +23,7 @@ Hardware-aware intelligent orchestration of data processing services
 | If the tool is a service, is it deployed and accessible somewhere, or can we deploy it? | K8s control plane extension |
 | Which OS / distro does the tool require? | See K8s |
 | Does the tool have any special hardware requirements (CPU, RAM, GPU)? | See K8s, Planner needs 2-4 CPUs, 2 GB RAM |
-| Which technology stack does the tool use? | K8s |
+| Which technology stack does the tool use? | K8s / K3s |
 | Does the tool need a database, and which one? | MongoDB |
 | What other prerequisites does the tool have (K8s etc.)? | N/A |
 
