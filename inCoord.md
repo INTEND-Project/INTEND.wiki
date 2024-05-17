@@ -25,7 +25,7 @@ Decentralized and federated decision coordinator for global adaptation
 | Does the tool have any special hardware requirements (CPU, RAM, GPU)? | TBD |
 | Which technology stack does the tool use? | TBD |
 | Does the tool need a database, and which one? | Probably KV storage and Knowledge Graph |
-| What other prerequisites does the tool have (k8s etc.)? | Containers and bare-metal supported |
+| What other prerequisites does the tool have (K8s etc.)? | Containers and bare-metal supported |
 
 ### Integration within INTEND
 | Question | Answer |
