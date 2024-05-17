@@ -31,5 +31,5 @@ Code-switching between intent knowledge graph and decision-making contexts
 | Question | Answer |
 | -------- | ------ |
 | What are the expected inputs of the tool? | A stakeholder's intent expressed in natural language either directly or from inChat  |
-| What are the expected outputs of the tool? | The retrieved context related to the stakeholder's intent that is sent to inChat / An instruction generated from the stakeholder’s intent based on the relevant context  |
+| What are the expected outputs of the tool? | The retrieved context related to the stakeholder's intent that is sent to inChat / An instruction generated from the stakeholder's intent based on the relevant context  |
 | How does the tool interact with the other tools in INTEND? | TBD, possible interactions with inChat, inGraph and inGen |
