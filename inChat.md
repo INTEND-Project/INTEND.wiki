@@ -1,0 +1,1 @@
+Chat-based interface for continual interaction between stakeholders and continuum
