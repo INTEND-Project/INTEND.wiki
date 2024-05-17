@@ -13,7 +13,7 @@ Chat-based interface for continual interaction between stakeholders and continuu
 | What is the development status of the tool (designed, implemented, released)? | Release available |
 | At what Technology Readiness Level (TRL) would you evaluate the tool right now? | 7 |
 | What TRL would you find desirable at the end of the project? | 8-9 |
-| Do you have a release plan? <br> _Which features are you foreseeing for each release?_ | First release in June for FILL UC, every 6 months |
+| Do you have a release plan? <br> _Which features are you foreseeing for each release?_ | First release in June for FILL UC, then every 6 months |
 
 ### Tech stack
 | Question | Answer |
